@@ -1,6 +1,6 @@
 # Ultraner Go SDK
 
-One API for payments across Africa: mobile money, cards, PayPal and wallets. Live in Tanzania and Rwanda, expanding across the continent.
+One API for payments across Africa: mobile money, cards, PayPal and wallets. Live in 14 markets: Benin, Cameroon, DR Congo, Gabon, Ivory Coast, Kenya, Mozambique, Republic of Congo, Rwanda, Senegal, Sierra Leone, Tanzania, Uganda and Zambia.
 
 - Docs: https://ultraner.com/docs
 - OpenAPI: https://ultraner.com/openapi.json
